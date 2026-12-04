@@ -1,36 +1,18 @@
 {
   "version": 1,
   "header": [
-    {
-      "label": "Home",
-      "page": "pag-boha"
-    },
+    { "label": "Home", "page": "pag-boha" },
     {
       "label": "Photography",
       "page": "pag-evsk",
       "all": "All photography",
       "children": [
-        {
-          "label": "People",
-          "page": "pag-yzuw",
-          "items": "people"
-        },
-        {
-          "label": "Places",
-          "page": "pag-rugs",
-          "items": "places"
-        }
+        { "label": "People", "page": "pag-yzuw", "items": "people" },
+        { "label": "Places", "page": "pag-rugs", "items": "places" }
       ]
     },
-    {
-      "label": "Projects",
-      "page": "pag-cwyg",
-      "all": "All projects",
-      "items": "projects"
-    },
-    {
-      "label": "About",
-      "page": "pag-lyos"
-    }
-  ]
+    { "label": "Projects", "page": "pag-cwyg", "all": "All projects", "items": "projects" },
+    { "label": "About", "page": "pag-lyos" }
+  ],
+  "rows": 6
 }

@@ -1,5 +1,11 @@
 {
   "version": 1,
   "color": { "brand": "#cfc8b8", "themeColor": "#050505", "scheme": "dark" },
-  "layout": { "containedCols": 96 }
+  "typography": {
+    "title": { "max": 124, "line": 1 }
+  },
+  "layout": { "containedCols": 96 },
+  "roleColors": {
+    "lightest": { "background": 1, "text": 2 }
+  }
 }

@@ -19,48 +19,31 @@
             {
               "src": "people/noor-vermeer/02.jpg",
               "link": {
-                "item": {
-                  "source": "people",
-                  "id": "itm-qw7b"
-                }
+                "item": { "source": "people", "id": "itm-qw7b" }
               },
               "label": "Noor Vermeer",
               "x": 7,
               "y": 9,
               "w": 13,
-              "phone": {
-                "x": 4,
-                "y": 10,
-                "w": 34
-              },
+              "phone": { "x": 4, "y": 10, "w": 34 },
               "depth": 0.35
             },
             {
               "src": "people/daan-okafor/02.jpg",
               "link": {
-                "item": {
-                  "source": "people",
-                  "id": "itm-3pdk"
-                }
+                "item": { "source": "people", "id": "itm-3pdk" }
               },
               "label": "Daan Okafor",
               "x": 31,
               "y": 4,
               "w": 10,
-              "phone": {
-                "x": 62,
-                "y": 6,
-                "w": 30
-              },
+              "phone": { "x": 62, "y": 6, "w": 30 },
               "depth": 0.7
             },
             {
               "src": "places/kasteel-de-haar/02.jpg",
               "link": {
-                "item": {
-                  "source": "places",
-                  "id": "itm-an0r"
-                }
+                "item": { "source": "places", "id": "itm-an0r" }
               },
               "label": "Kasteel de Haar",
               "x": 63,
@@ -72,10 +55,7 @@
             {
               "src": "people/noor-vermeer/06.jpg",
               "link": {
-                "item": {
-                  "source": "people",
-                  "id": "itm-qw7b"
-                }
+                "item": { "source": "people", "id": "itm-qw7b" }
               },
               "label": "Noor Vermeer",
               "x": 85,
@@ -87,49 +67,32 @@
             {
               "src": "people/daan-okafor/05.jpg",
               "link": {
-                "item": {
-                  "source": "people",
-                  "id": "itm-3pdk"
-                }
+                "item": { "source": "people", "id": "itm-3pdk" }
               },
               "label": "Daan Okafor",
               "x": 2,
               "y": 58,
               "w": 12,
-              "phone": {
-                "x": 6,
-                "y": 66,
-                "w": 28
-              },
+              "phone": { "x": 6, "y": 66, "w": 28 },
               "depth": 0.8
             },
             {
               "src": "people/noor-vermeer/04.jpg",
               "link": {
-                "item": {
-                  "source": "people",
-                  "id": "itm-qw7b"
-                }
+                "item": { "source": "people", "id": "itm-qw7b" }
               },
               "label": "Noor Vermeer",
               "x": 22,
               "y": 50,
               "w": 12,
-              "phone": {
-                "x": 40,
-                "y": 58,
-                "w": 30
-              },
+              "phone": { "x": 40, "y": 58, "w": 30 },
               "depth": 1,
               "layer": "front"
             },
             {
               "src": "places/concrete-studies/05.jpg",
               "link": {
-                "item": {
-                  "source": "places",
-                  "id": "itm-lyke"
-                }
+                "item": { "source": "places", "id": "itm-lyke" }
               },
               "label": "Concrete Studies",
               "x": 47,
@@ -141,30 +104,20 @@
             {
               "src": "people/daan-okafor/01.jpg",
               "link": {
-                "item": {
-                  "source": "people",
-                  "id": "itm-3pdk"
-                }
+                "item": { "source": "people", "id": "itm-3pdk" }
               },
               "label": "Daan Okafor",
               "x": 66,
               "y": 52,
               "w": 12,
-              "phone": {
-                "x": 70,
-                "y": 70,
-                "w": 26
-              },
+              "phone": { "x": 70, "y": 70, "w": 26 },
               "depth": 0.85,
               "layer": "front"
             },
             {
               "src": "people/noor-vermeer/01.jpg",
               "link": {
-                "item": {
-                  "source": "people",
-                  "id": "itm-qw7b"
-                }
+                "item": { "source": "people", "id": "itm-qw7b" }
               },
               "label": "Noor Vermeer",
               "x": 86,
@@ -176,9 +129,7 @@
           ],
           "motion": {
             "elements": {
-              "hero.title": {
-                "animation": "stagger-up"
-              }
+              "hero.title": { "animation": "stagger-up" }
             }
           }
         }
@@ -200,9 +151,7 @@
               ]
             }
           ],
-          "motion": {
-            "animation": "scrub-words"
-          }
+          "motion": { "animation": "scrub-words" }
         }
       ],
       "height": "half"
@@ -216,56 +165,33 @@
           "body": [
             {
               "style": "heading",
-              "text": [
-                {
-                  "t": "Models I've worked with"
-                }
-              ]
+              "text": [{ "t": "Models I've worked with" }]
             }
           ],
           "place": "bottom",
           "layout": {
-            "base": {
-              "col": 1,
-              "span": 88,
-              "row": 3
-            },
-            "phone": {
-              "col": 1,
-              "span": 60,
-              "row": 5
-            }
+            "base": { "span": 88, "row": 3 },
+            "phone": { "col": 1, "span": 60, "row": 5 }
           },
-          "motion": {
-            "animation": "split-lines"
-          }
+          "motion": { "animation": "split-lines" }
         },
         {
           "id": "wdg-k7sa",
           "type": "button",
           "label": "See all",
           "config": {
-            "link": {
-              "page": "pag-yzuw"
-            }
+            "link": { "page": "pag-yzuw" }
           },
           "place": "left bottom",
           "layout": {
             "base": {
               "col": 109,
-              "span": 12,
-              "link": {
-                "to": "wdg-k7hd",
-                "gap": -5
-              }
+              "link": { "to": "wdg-k7hd", "gap": -5 }
             },
             "phone": {
               "col": 1,
               "span": 20,
-              "link": {
-                "to": "wdg-k7hd",
-                "gap": 2
-              },
+              "link": { "to": "wdg-k7hd", "gap": 2 },
               "row": 1
             }
           }
@@ -273,36 +199,26 @@
         {
           "id": "wdg-xh7b",
           "type": "list",
-          "source": {
-            "mode": "all",
-            "from": "people"
-          },
+          "source": { "mode": "all", "from": "people" },
           "config": {
             "template": "tpl-acrp",
             "columns": "3",
             "gap": 2,
-            "phoneColumns": "1"
+            "phoneColumns": "1",
+            "missing": "show"
           },
           "layout": {
             "base": {
-              "link": {
-                "to": "wdg-k7hd",
-                "gap": 9
-              }
+              "link": { "to": "wdg-k7hd", "gap": 9 }
             },
             "phone": {
               "col": 1,
               "span": 60,
-              "link": {
-                "to": "wdg-k7sa",
-                "gap": 12
-              },
+              "link": { "to": "wdg-k7sa", "gap": 12 },
               "row": 1
             }
           },
-          "motion": {
-            "animation": "grid-reveal"
-          }
+          "motion": { "animation": "grid-reveal" }
         }
       ]
     },
@@ -315,56 +231,33 @@
           "body": [
             {
               "style": "heading",
-              "text": [
-                {
-                  "t": "Buildings, streets & castles"
-                }
-              ]
+              "text": [{ "t": "Buildings, streets & castles" }]
             }
           ],
           "place": "bottom",
           "layout": {
-            "base": {
-              "col": 1,
-              "span": 88,
-              "row": 3
-            },
-            "phone": {
-              "col": 1,
-              "span": 60,
-              "row": 5
-            }
+            "base": { "span": 88, "row": 3 },
+            "phone": { "col": 1, "span": 60, "row": 5 }
           },
-          "motion": {
-            "animation": "split-lines"
-          }
+          "motion": { "animation": "split-lines" }
         },
         {
           "id": "wdg-p3sa",
           "type": "button",
           "label": "See all",
           "config": {
-            "link": {
-              "page": "pag-rugs"
-            }
+            "link": { "page": "pag-rugs" }
           },
           "place": "left bottom",
           "layout": {
             "base": {
               "col": 109,
-              "span": 12,
-              "link": {
-                "to": "wdg-p3hd",
-                "gap": -5
-              }
+              "link": { "to": "wdg-p3hd", "gap": -5 }
             },
             "phone": {
               "col": 1,
               "span": 20,
-              "link": {
-                "to": "wdg-p3hd",
-                "gap": 2
-              },
+              "link": { "to": "wdg-p3hd", "gap": 2 },
               "row": 1
             }
           }
@@ -372,37 +265,20 @@
         {
           "id": "wdg-vnrc",
           "type": "list",
-          "source": {
-            "mode": "all",
-            "from": "places"
-          },
-          "config": {
-            "template": "tpl-acrl",
-            "columns": "2",
-            "gap": 2,
-            "phoneColumns": "1"
-          },
+          "source": { "mode": "all", "from": "places" },
+          "config": { "template": "tpl-acrl", "columns": "2", "gap": 2, "phoneColumns": "1" },
           "layout": {
             "base": {
-              "link": {
-                "to": "wdg-p3hd",
-                "gap": 9
-              }
+              "link": { "to": "wdg-p3hd", "gap": 9 }
             },
             "phone": {
               "col": 1,
               "span": 60,
-              "link": {
-                "to": "wdg-p3sa",
-                "gap": 12
-              },
+              "link": { "to": "wdg-p3sa", "gap": 12 },
               "row": 1
             }
           },
-          "motion": {
-            "animation": "grid-reveal",
-            "stagger": 0.15
-          }
+          "motion": { "animation": "grid-reveal", "stagger": 0.15 }
         }
       ]
     },
@@ -415,56 +291,33 @@
           "body": [
             {
               "style": "heading",
-              "text": [
-                {
-                  "t": "Things I build"
-                }
-              ]
+              "text": [{ "t": "Things I build" }]
             }
           ],
           "place": "bottom",
           "layout": {
-            "base": {
-              "col": 1,
-              "span": 88,
-              "row": 3
-            },
-            "phone": {
-              "col": 1,
-              "span": 60,
-              "row": 5
-            }
+            "base": { "span": 88, "row": 3 },
+            "phone": { "col": 1, "span": 60, "row": 5 }
           },
-          "motion": {
-            "animation": "split-lines"
-          }
+          "motion": { "animation": "split-lines" }
         },
         {
           "id": "wdg-r9sa",
           "type": "button",
           "label": "See all",
           "config": {
-            "link": {
-              "page": "pag-cwyg"
-            }
+            "link": { "page": "pag-cwyg" }
           },
           "place": "left bottom",
           "layout": {
             "base": {
               "col": 109,
-              "span": 12,
-              "link": {
-                "to": "wdg-r9hd",
-                "gap": -5
-              }
+              "link": { "to": "wdg-r9hd", "gap": -5 }
             },
             "phone": {
               "col": 1,
               "span": 20,
-              "link": {
-                "to": "wdg-r9hd",
-                "gap": 2
-              },
+              "link": { "to": "wdg-r9hd", "gap": 2 },
               "row": 1
             }
           }
@@ -472,35 +325,20 @@
         {
           "id": "wdg-57ry",
           "type": "list",
-          "source": {
-            "mode": "all",
-            "from": "projects"
-          },
-          "config": {
-            "template": "tpl-prow",
-            "columns": "1"
-          },
+          "source": { "mode": "all", "from": "projects" },
+          "config": { "template": "tpl-prow", "columns": "1" },
           "layout": {
             "base": {
-              "link": {
-                "to": "wdg-r9hd",
-                "gap": 8
-              }
+              "link": { "to": "wdg-r9hd", "gap": 8 }
             },
             "phone": {
               "col": 1,
               "span": 60,
-              "link": {
-                "to": "wdg-r9sa",
-                "gap": 12
-              },
+              "link": { "to": "wdg-r9sa", "gap": 12 },
               "row": 1
             }
           },
-          "motion": {
-            "animation": "list-up",
-            "trigger": "load"
-          }
+          "motion": { "animation": "list-up", "trigger": "load" }
         }
       ]
     }
