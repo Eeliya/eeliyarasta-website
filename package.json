@@ -10,13 +10,13 @@
     "preview": "ewcms preview",
     "check": "ewcms check",
     "check:links": "ewcms check --links --no-lint",
-    "photos": "ewcms photos",
+    "images": "ewcms images",
     "publish-media": "ewcms publish-media",
     "postinstall": "node -e \"try{require('child_process').execFileSync('git',['config','core.hooksPath','.githooks'],{stdio:'ignore'})}catch{}\""
   },
   "license": "MIT",
   "dependencies": {
-    "ewcms": "github:EverythingWidget/ewcms#51d98ea212d1ebcda7afc3b5eaa800d6c60c24dd"
+    "ewcms": "github:EverythingWidget/ewcms#df66d9db811672095380c6bc79f49e1da116db87"
   },
   "engines": {
     "node": "^20.19.0 || >=22.12.0"

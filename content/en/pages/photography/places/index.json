@@ -1,17 +1,17 @@
 {
   "version": 1,
   "kind": "page",
-  "id": "pg-rugs",
+  "id": "pag-rugs",
   "curtainText": "Places",
   "meta": {
     "description": "Places and architecture photographed by Eeliya Rasta."
   },
   "sections": [
     {
-      "id": "s-jrwb",
+      "id": "sec-jrwb",
       "widgets": [
         {
-          "id": "w-erex",
+          "id": "wdg-erex",
           "type": "text",
           "body": [
             {
@@ -46,10 +46,10 @@
       ]
     },
     {
-      "id": "s-v6rg",
+      "id": "sec-v6rg",
       "widgets": [
         {
-          "id": "w-syyw",
+          "id": "wdg-syyw",
           "motion": {
             "animation": "grid-reveal",
             "trigger": "load",
@@ -61,7 +61,7 @@
             "from": "places"
           },
           "config": {
-            "template": "t-acrl",
+            "template": "tpl-acrl",
             "columns": "2",
             "gap": 2,
             "phoneColumns": "1"

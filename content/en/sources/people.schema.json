@@ -22,11 +22,11 @@
       "type": "multiline",
       "help": "Under the name on the album page; also its search description"
     },
-    { "key": "photos", "label": "Photos", "type": "photos" },
+    { "key": "images", "label": "Photos", "type": "images" },
     {
       "key": "cover",
       "label": "Cover photo",
-      "type": "photo",
+      "type": "image",
       "width": "half",
       "help": "One of its photos; empty: the first"
     },

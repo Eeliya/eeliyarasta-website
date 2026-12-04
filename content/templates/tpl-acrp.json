@@ -9,12 +9,12 @@
   },
   "sections": [
     {
-      "id": "s-acrp",
+      "id": "sec-acrp",
       "widgets": [
         {
-          "id": "w-cpho",
-          "type": "photo",
-          "role": "photo",
+          "id": "wdg-cpho",
+          "type": "image",
+          "role": "image",
           "src": [
             {
               "property": "cover"
@@ -32,7 +32,7 @@
           }
         },
         {
-          "id": "w-cnam",
+          "id": "wdg-cnam",
           "type": "text",
           "role": "name",
           "body": [
@@ -50,14 +50,14 @@
               "col": 1,
               "span": 120,
               "link": {
-                "to": "w-cpho",
+                "to": "wdg-cpho",
                 "gap": 3
               }
             }
           }
         },
         {
-          "id": "w-cmet",
+          "id": "wdg-cmet",
           "type": "text",
           "role": "meta",
           "body": [
@@ -81,7 +81,7 @@
               "col": 1,
               "span": 120,
               "link": {
-                "to": "w-cnam",
+                "to": "wdg-cnam",
                 "gap": 1
               }
             }

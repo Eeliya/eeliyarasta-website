@@ -3,34 +3,34 @@
   "header": [
     {
       "label": "Home",
-      "page": "pg-boha"
+      "page": "pag-boha"
     },
     {
       "label": "Photography",
-      "page": "pg-evsk",
+      "page": "pag-evsk",
       "all": "All photography",
       "children": [
         {
           "label": "People",
-          "page": "pg-yzuw",
+          "page": "pag-yzuw",
           "items": "people"
         },
         {
           "label": "Places",
-          "page": "pg-rugs",
+          "page": "pag-rugs",
           "items": "places"
         }
       ]
     },
     {
       "label": "Projects",
-      "page": "pg-cwyg",
+      "page": "pag-cwyg",
       "all": "All projects",
       "items": "projects"
     },
     {
       "label": "About",
-      "page": "pg-lyos"
+      "page": "pag-lyos"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "version": 1,
   "items": [
     {
-      "id": "p-an0r",
+      "id": "itm-an0r",
       "slug": "kasteel-de-haar",
       "title": "Kasteel de Haar",
       "placeholder": true,
@@ -12,7 +12,7 @@
       "body": "A neo-gothic castle mirrored in its moat. Towers, brick and long reflections on a still autumn morning.",
       "accent": "",
       "cover": "places/kasteel-de-haar/02.jpg",
-      "photos": [
+      "images": [
         "places/kasteel-de-haar/01.jpg",
         "places/kasteel-de-haar/02.jpg",
         "places/kasteel-de-haar/03.jpg",
@@ -25,7 +25,7 @@
       "curtainText": "Kasteel de Haar"
     },
     {
-      "id": "p-lyke",
+      "id": "itm-lyke",
       "slug": "concrete-studies",
       "title": "Concrete Studies",
       "placeholder": true,
@@ -35,7 +35,7 @@
       "body": "Brutalist lines, stairwells and hard shadows. An ongoing series about light falling on concrete.",
       "accent": "#8fa3b0",
       "cover": "places/concrete-studies/01.jpg",
-      "photos": [
+      "images": [
         "places/concrete-studies/01.jpg",
         "places/concrete-studies/02.jpg",
         "places/concrete-studies/03.jpg",

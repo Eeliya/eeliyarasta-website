@@ -8,15 +8,15 @@
   },
   "sections": [
     {
-      "id": "s-pmor",
+      "id": "sec-pmor",
       "widgets": [
         {
-          "id": "w-mpho",
-          "type": "photo",
-          "role": "photo",
+          "id": "wdg-mpho",
+          "type": "image",
+          "role": "image",
           "src": [
             {
-              "property": "photo"
+              "property": "image"
             }
           ],
           "size": "aspect",
@@ -37,7 +37,7 @@
           }
         },
         {
-          "id": "w-mbod",
+          "id": "wdg-mbod",
           "type": "text",
           "role": "body",
           "body": [
@@ -61,14 +61,14 @@
               "span": 60,
               "row": 1,
               "link": {
-                "to": "w-mpho",
+                "to": "wdg-mpho",
                 "gap": 4
               }
             }
           }
         },
         {
-          "id": "w-mlnk",
+          "id": "wdg-mlnk",
           "type": "button",
           "role": "visit",
           "label": [
@@ -90,7 +90,7 @@
               "span": 30,
               "row": 1,
               "link": {
-                "to": "w-mbod",
+                "to": "wdg-mbod",
                 "gap": 4
               }
             },
@@ -99,7 +99,7 @@
               "span": 40,
               "row": 1,
               "link": {
-                "to": "w-mbod",
+                "to": "wdg-mbod",
                 "gap": 4
               }
             }

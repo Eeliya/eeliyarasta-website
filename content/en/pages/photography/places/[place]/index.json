@@ -1,16 +1,16 @@
 {
   "version": 1,
   "kind": "page",
-  "id": "pg-h6eg",
-  "main": "w-gbxt",
+  "id": "pag-h6eg",
+  "main": "wdg-gbxt",
   "sections": [
     {
-      "id": "s-gaii",
+      "id": "sec-gaii",
       "height": "full",
       "width": "full",
       "widgets": [
         {
-          "id": "w-gbxt",
+          "id": "wdg-gbxt",
           "type": "list",
           "source": {
             "mode": "url",
@@ -26,7 +26,7 @@
             }
           },
           "config": {
-            "template": "t-albl",
+            "template": "tpl-albl",
             "columns": "1"
           }
         }

@@ -1,15 +1,15 @@
 {
   "version": 1,
   "kind": "page",
-  "id": "pg-evsk",
+  "id": "pag-evsk",
   "curtainText": "Photography",
   "meta": { "description": "People and places photographed by Eeliya Rasta." },
   "sections": [
     {
-      "id": "s-a58t",
+      "id": "sec-a58t",
       "widgets": [
         {
-          "id": "w-9m0e",
+          "id": "wdg-9m0e",
           "type": "text",
           "body": [
             {
@@ -33,10 +33,10 @@
       ]
     },
     {
-      "id": "s-oq6n",
+      "id": "sec-oq6n",
       "widgets": [
         {
-          "id": "w-2wrz",
+          "id": "wdg-2wrz",
           "type": "list",
           "config": {
             "custom": true,
@@ -47,13 +47,13 @@
             "items": [
               {
                 "title": "People",
-                "photo": "people/noor-vermeer/01.jpg",
+                "image": "people/noor-vermeer/01.jpg",
                 "source": "people",
                 "unit": "models"
               },
               {
                 "title": "Places",
-                "photo": "places/kasteel-de-haar/02.jpg",
+                "image": "places/kasteel-de-haar/02.jpg",
                 "source": "places",
                 "unit": "places"
               }

@@ -1,14 +1,14 @@
 {
   "version": 1,
   "kind": "page",
-  "id": "pg-lyos",
+  "id": "pag-lyos",
   "sections": [
     {
-      "id": "s-ud3l",
+      "id": "sec-ud3l",
       "widgets": [
         {
-          "id": "w-wrvr",
-          "type": "photo",
+          "id": "wdg-wrvr",
+          "type": "image",
           "src": "about/x100v.jpg",
           "caption": "Photo: Aleksandrs Karevs / Unsplash",
           "size": "aspect",
@@ -19,7 +19,7 @@
           }
         },
         {
-          "id": "w-ab7l",
+          "id": "wdg-ab7l",
           "type": "text",
           "body": [
             {
@@ -33,12 +33,12 @@
               "col": 1,
               "span": 60,
               "row": 80,
-              "link": { "to": "w-wrvr", "gap": 4 }
+              "link": { "to": "wdg-wrvr", "gap": 4 }
             }
           }
         },
         {
-          "id": "w-ab0h",
+          "id": "wdg-ab0h",
           "type": "text",
           "body": [
             {
@@ -52,19 +52,19 @@
             "base": {
               "col": 60,
               "span": 50,
-              "link": { "to": "w-ab7l", "gap": 7 },
+              "link": { "to": "wdg-ab7l", "gap": 7 },
               "row": 9
             },
             "phone": {
               "col": 1,
               "span": 60,
               "row": 83,
-              "link": { "to": "w-ab7l", "gap": 2 }
+              "link": { "to": "wdg-ab7l", "gap": 2 }
             }
           }
         },
         {
-          "id": "w-ab1t",
+          "id": "wdg-ab1t",
           "type": "text",
           "body": [
             {
@@ -94,19 +94,19 @@
             "base": {
               "col": 60,
               "span": 46,
-              "link": { "to": "w-ab0h", "gap": 3 },
+              "link": { "to": "wdg-ab0h", "gap": 3 },
               "row": 13
             },
             "phone": {
               "col": 1,
               "span": 60,
               "row": 86,
-              "link": { "to": "w-ab0h", "gap": 2 }
+              "link": { "to": "wdg-ab0h", "gap": 2 }
             }
           }
         },
         {
-          "id": "w-ab2f",
+          "id": "wdg-ab2f",
           "type": "text",
           "body": [
             {
@@ -130,19 +130,19 @@
             "base": {
               "col": 60,
               "span": 29,
-              "link": { "to": "w-ab1t", "gap": 3 },
+              "link": { "to": "wdg-ab1t", "gap": 3 },
               "row": 17
             },
             "phone": {
               "col": 1,
               "span": 29,
-              "link": { "to": "w-ab1t", "gap": 2 },
+              "link": { "to": "wdg-ab1t", "gap": 2 },
               "row": 89
             }
           }
         },
         {
-          "id": "w-ab3f",
+          "id": "wdg-ab3f",
           "type": "text",
           "body": [
             {
@@ -165,19 +165,19 @@
           "layout": {
             "base": {
               "col": 92,
-              "link": { "to": "w-ab1t", "gap": 3 },
+              "link": { "to": "wdg-ab1t", "gap": 3 },
               "row": 17
             },
             "phone": {
               "col": 31,
               "span": 30,
-              "link": { "to": "w-ab1t", "gap": 2 },
+              "link": { "to": "wdg-ab1t", "gap": 2 },
               "row": 89
             }
           }
         },
         {
-          "id": "w-ab4e",
+          "id": "wdg-ab4e",
           "type": "button",
           "label": "Email me",
           "config": {
@@ -187,19 +187,19 @@
             "base": {
               "col": 60,
               "span": 12,
-              "link": { "to": "w-ab2f", "gap": 3 },
+              "link": { "to": "wdg-ab2f", "gap": 3 },
               "row": 21
             },
             "phone": {
               "col": 1,
               "span": 20,
-              "link": { "to": "w-ab2f", "gap": 2 },
+              "link": { "to": "wdg-ab2f", "gap": 2 },
               "row": 92
             }
           }
         },
         {
-          "id": "w-ab5i",
+          "id": "wdg-ab5i",
           "type": "button",
           "label": "Instagram",
           "config": {
@@ -209,19 +209,19 @@
             "base": {
               "col": 73,
               "span": 14,
-              "link": { "to": "w-ab2f", "gap": 3 },
+              "link": { "to": "wdg-ab2f", "gap": 3 },
               "row": 21
             },
             "phone": {
               "col": 22,
               "span": 24,
-              "link": { "to": "w-ab2f", "gap": 2 },
+              "link": { "to": "wdg-ab2f", "gap": 2 },
               "row": 92
             }
           }
         },
         {
-          "id": "w-ab6y",
+          "id": "wdg-ab6y",
           "type": "button",
           "label": "YouTube",
           "config": {
@@ -231,13 +231,13 @@
             "base": {
               "col": 88,
               "span": 13,
-              "link": { "to": "w-ab2f", "gap": 3 },
+              "link": { "to": "wdg-ab2f", "gap": 3 },
               "row": 21
             },
             "phone": {
               "col": 1,
               "span": 22,
-              "link": { "to": "w-ab4e", "gap": 2 },
+              "link": { "to": "wdg-ab4e", "gap": 2 },
               "row": 95
             }
           }

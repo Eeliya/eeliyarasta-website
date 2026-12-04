@@ -15,7 +15,7 @@
     { "key": "type", "label": "Kind", "type": "text", "width": "half", "list": true },
     { "key": "year", "label": "Year", "type": "number", "width": "half" },
     { "key": "body", "label": "Description", "type": "multiline" },
-    { "key": "photo", "label": "Photo", "type": "photo" },
+    { "key": "image", "label": "Photo", "type": "image" },
     { "key": "url", "label": "Link", "type": "link", "help": "https://…; empty: no link" },
     { "key": "linkLabel", "label": "Link text", "type": "text", "width": "half" },
     {

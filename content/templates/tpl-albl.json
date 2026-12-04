@@ -8,10 +8,10 @@
   },
   "sections": [
     {
-      "id": "s-albl",
+      "id": "sec-albl",
       "widgets": [
         {
-          "id": "w-aback",
+          "id": "wdg-aback",
           "type": "button",
           "role": "back",
           "label": "← Places",
@@ -36,7 +36,7 @@
           }
         },
         {
-          "id": "w-atit",
+          "id": "wdg-atit",
           "type": "text",
           "role": "title",
           "body": [
@@ -55,7 +55,7 @@
               "span": 30,
               "row": 1,
               "link": {
-                "to": "w-aback",
+                "to": "wdg-aback",
                 "gap": 6
               }
             },
@@ -64,14 +64,14 @@
               "span": 60,
               "row": 1,
               "link": {
-                "to": "w-aback",
+                "to": "wdg-aback",
                 "gap": 4
               }
             }
           }
         },
         {
-          "id": "w-af00",
+          "id": "wdg-af00",
           "type": "text",
           "role": "fact",
           "body": [
@@ -96,7 +96,7 @@
               "span": 14,
               "row": 1,
               "link": {
-                "to": "w-atit",
+                "to": "wdg-atit",
                 "gap": 6
               }
             },
@@ -105,14 +105,14 @@
               "span": 29,
               "row": 1,
               "link": {
-                "to": "w-atit",
+                "to": "wdg-atit",
                 "gap": 6
               }
             }
           }
         },
         {
-          "id": "w-af00v",
+          "id": "wdg-af00v",
           "type": "text",
           "role": "fact",
           "body": [
@@ -137,7 +137,7 @@
               "span": 14,
               "row": 1,
               "link": {
-                "to": "w-af00",
+                "to": "wdg-af00",
                 "gap": 1
               }
             },
@@ -146,14 +146,14 @@
               "span": 29,
               "row": 1,
               "link": {
-                "to": "w-af00",
+                "to": "wdg-af00",
                 "gap": 2
               }
             }
           }
         },
         {
-          "id": "w-af01",
+          "id": "wdg-af01",
           "type": "text",
           "role": "fact",
           "body": [
@@ -178,7 +178,7 @@
               "span": 14,
               "row": 1,
               "link": {
-                "to": "w-atit",
+                "to": "wdg-atit",
                 "gap": 6
               }
             },
@@ -187,14 +187,14 @@
               "span": 29,
               "row": 1,
               "link": {
-                "to": "w-atit",
+                "to": "wdg-atit",
                 "gap": 6
               }
             }
           }
         },
         {
-          "id": "w-af01v",
+          "id": "wdg-af01v",
           "type": "text",
           "role": "fact",
           "body": [
@@ -219,7 +219,7 @@
               "span": 14,
               "row": 1,
               "link": {
-                "to": "w-af01",
+                "to": "wdg-af01",
                 "gap": 1
               }
             },
@@ -228,14 +228,14 @@
               "span": 29,
               "row": 1,
               "link": {
-                "to": "w-af01",
+                "to": "wdg-af01",
                 "gap": 2
               }
             }
           }
         },
         {
-          "id": "w-abod",
+          "id": "wdg-abod",
           "type": "text",
           "role": "summary",
           "body": [
@@ -254,7 +254,7 @@
               "span": 30,
               "row": 1,
               "link": {
-                "to": "w-af00v",
+                "to": "wdg-af00v",
                 "gap": 5
               }
             },
@@ -263,25 +263,25 @@
               "span": 60,
               "row": 1,
               "link": {
-                "to": "w-af00v",
+                "to": "wdg-af00v",
                 "gap": 5
               }
             }
           }
         },
         {
-          "id": "w-apho",
+          "id": "wdg-apho",
           "type": "list",
-          "role": "photos",
+          "role": "images",
           "source": {
             "mode": "property",
-            "property": "photos"
+            "property": "images"
           },
           "config": {
-            "template": "preset:photo",
+            "template": "preset:image",
             "arrangement": "carousel",
             "counter": true,
-            "thumbnails": "photos",
+            "thumbnails": "images",
             "arrows": true,
             "credit": true,
             "slideRatio": "auto",
@@ -298,7 +298,7 @@
               "span": 60,
               "row": 1,
               "link": {
-                "to": "w-abod",
+                "to": "wdg-abod",
                 "gap": 6
               }
             }

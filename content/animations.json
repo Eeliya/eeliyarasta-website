@@ -36,7 +36,7 @@
       "delay": 0,
       "start": "top 85%"
     },
-    "photo-reveal": {
+    "image-reveal": {
       "type": "reveal",
       "from": { "clipPath": "inset(100% 0% 0% 0%)", "scale": 1.15 },
       "to": { "clipPath": "inset(0% 0% 0% 0%)", "scale": 1 },
@@ -171,12 +171,12 @@
     }
   },
   "targets": {
-    "hero.photos": { "animation": "scatter-drift" },
+    "hero.images": { "animation": "scatter-drift" },
     "hero.title": { "animation": "fade-in" },
     "hero.meta": { "animation": "fade-up", "trigger": "load", "delay": 1.1, "duration": 1.2 },
     "section.label": { "animation": "fade-up", "duration": 0.9 },
     "section.title": { "animation": "split-lines" },
-    "place.card.photo": { "animation": "parallax" },
+    "place.card.image": { "animation": "parallax" },
     "projects.preview": { "animation": "hover-preview" },
     "page.title": { "animation": "split-chars", "trigger": "load" },
     "page.intro": { "animation": "fade-up", "trigger": "load", "delay": 0.45 }

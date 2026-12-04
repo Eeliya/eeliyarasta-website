@@ -11,10 +11,10 @@
   },
   "sections": [
     {
-      "id": "s-prow",
+      "id": "sec-prow",
       "widgets": [
         {
-          "id": "w-pnum",
+          "id": "wdg-pnum",
           "type": "text",
           "role": "num",
           "body": [
@@ -36,7 +36,7 @@
           }
         },
         {
-          "id": "w-ptit",
+          "id": "wdg-ptit",
           "type": "text",
           "role": "title",
           "body": [
@@ -63,7 +63,7 @@
           }
         },
         {
-          "id": "w-ptyp",
+          "id": "wdg-ptyp",
           "type": "text",
           "role": "kind",
           "body": [
@@ -87,14 +87,14 @@
               "span": 40,
               "row": 1,
               "link": {
-                "to": "w-ptit",
+                "to": "wdg-ptit",
                 "gap": 1
               }
             }
           }
         },
         {
-          "id": "w-pyea",
+          "id": "wdg-pyea",
           "type": "text",
           "role": "year",
           "body": [
@@ -121,7 +121,7 @@
           }
         },
         {
-          "id": "w-popn",
+          "id": "wdg-popn",
           "type": "details",
           "size": "rows",
           "layout": {
@@ -139,7 +139,7 @@
             }
           },
           "config": {
-            "template": "t-pmor",
+            "template": "tpl-pmor",
             "icon": "plus",
             "screenReaderName": [
               {

@@ -1,16 +1,16 @@
 {
   "version": 1,
   "kind": "page",
-  "id": "pg-gk6t",
-  "main": "w-j8hg",
+  "id": "pag-gk6t",
+  "main": "wdg-j8hg",
   "sections": [
     {
-      "id": "s-2jiz",
+      "id": "sec-2jiz",
       "height": "full",
       "width": "full",
       "widgets": [
         {
-          "id": "w-j8hg",
+          "id": "wdg-j8hg",
           "type": "list",
           "source": {
             "mode": "url",
@@ -26,7 +26,7 @@
             }
           },
           "config": {
-            "template": "t-albp",
+            "template": "tpl-albp",
             "columns": "1"
           }
         }

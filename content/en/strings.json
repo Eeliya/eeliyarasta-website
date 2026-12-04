@@ -2,7 +2,6 @@
   "version": 1,
   "header": {
     "menu": "Menu",
-    "close": "Close",
-    "clock": "NL"
+    "close": "Close"
   }
 }

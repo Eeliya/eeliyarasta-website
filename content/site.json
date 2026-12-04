@@ -11,10 +11,9 @@
   "entityType": "Person",
   "tagline": "Portrait & editorial photography",
   "location": "Netherlands",
-  "timezone": "Europe/Amsterdam",
   "jobTitle": "Photographer",
   "country": "NL",
-  "ogPhoto": "people/noor-vermeer/02.jpg",
+  "ogImage": "people/noor-vermeer/02.jpg",
   "email": "hello@eeliyarasta.com",
   "emailIsPlaceholder": true,
   "social": [

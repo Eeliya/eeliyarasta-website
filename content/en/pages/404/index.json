@@ -1,16 +1,16 @@
 {
   "version": 1,
   "kind": "page",
-  "id": "pg-078h",
+  "id": "pag-078h",
   "curtainText": "Not found",
   "meta": { "title": "Not found", "description": "Page not found." },
   "sections": [
     {
-      "id": "s-yzyj",
+      "id": "sec-yzyj",
       "height": "full",
       "widgets": [
         {
-          "id": "w-89og",
+          "id": "wdg-89og",
           "type": "text",
           "body": [
             {
@@ -28,15 +28,15 @@
           ]
         },
         {
-          "id": "w-56q5",
+          "id": "wdg-56q5",
           "type": "button",
           "label": "Back home",
           "config": {
-            "link": { "page": "pg-boha" }
+            "link": { "page": "pag-boha" }
           },
           "layout": {
             "base": {
-              "link": { "to": "w-89og", "gap": 2 }
+              "link": { "to": "wdg-89og", "gap": 2 }
             }
           }
         }

@@ -74,8 +74,8 @@
   --item-gap: 16px;
   --item-bg: transparent;
   --item-bg-hover: var(--item-bg);
-  --item-photo-ratio: 4 / 5;
-  --item-photo-fit: cover;
+  --item-image-ratio: 4 / 5;
+  --item-image-fit: cover;
 
   @media (width <= $bp-sm) {
     --header-h: 64px;
