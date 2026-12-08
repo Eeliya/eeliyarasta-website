@@ -77,6 +77,30 @@
   --item-image-ratio: 4 / 5;
   --item-image-fit: cover;
 
+  // the type scale: each text style's font size, between min and max as the window grows (px;
+  // equal: a fixed size) and its line height (× the size). These are the engine's defaults.
+  --type-title-min: 72px;
+  --type-title-max: 250px;
+  --type-title-lh: 0.82;
+  --type-heading-min: 38px;
+  --type-heading-max: 104px;
+  --type-heading-lh: 0.92;
+  --type-subheading-min: 22px;
+  --type-subheading-max: 36px;
+  --type-subheading-lh: 1.15;
+  --type-statement-min: 30px;
+  --type-statement-max: 72px;
+  --type-statement-lh: 1.06;
+  --type-paragraph-min: 16px;
+  --type-paragraph-max: 16px;
+  --type-paragraph-lh: 1.75;
+  --type-label-min: 11px;
+  --type-label-max: 11px;
+  --type-label-lh: 1.55;
+  --type-small-min: 12px;
+  --type-small-max: 12px;
+  --type-small-lh: 1.5;
+
   @media (width <= $bp-sm) {
     --header-h: 64px;
   }
