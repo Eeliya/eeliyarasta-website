@@ -6,29 +6,8 @@
 @use 'site-core/tokens' as *;
 
 :root {
-  --bg: #050505;
-  --bg-2: #101010;
-  --fg: #f2efe9;
-  --muted: rgb(242 239 233 / 0.55);
-  --faint: rgb(242 239 233 / 0.32);
-  --solid-faint: #aaa;
-  --line: rgb(255 255 255 / 0.1);
   --accent: #cfc8b8;
-  // the brand colour: fixed, never tweened per album like --accent. Links, the menu, focus rings,
-  // the glass, the header's dot: what stays on-brand. The default: content/theme.json
-  // "color": { "brand" } (Theme › Color in the editor) wins over it.
-  --brand: #cfc8b8;
-  --solid-card: #212121;
-  --solid-card-peek: #2f2f2f;
-  // text a step stronger than --muted (nav links, album summaries); on a --fg fill
-  --soft: rgb(242 239 233 / 0.78);
-  --on-fg: #000;
   --error: #e5776b;
-  // the header bar, a nav link's hover and open fills, a card's hover
-  --header-fill: #111e;
-  --hover-fill: rgb(255 255 255 / 0.08);
-  --hover-fill-soft: rgb(255 255 255 / 0.07);
-  --open-fill: #333;
   // the glass surfaces' base (tinted by --accent: _glass.scss)
   --glass-base: rgb(30 30 30 / 0.42);
   --glass-base-hover: rgb(52 52 52 / 0.5);
@@ -72,8 +51,6 @@
   --item-pad-m: 16px;
   --item-pad-l: 24px;
   --item-gap: 16px;
-  --item-bg: transparent;
-  --item-bg-hover: var(--item-bg);
   --item-image-ratio: 4 / 5;
   --item-image-fit: cover;
 
