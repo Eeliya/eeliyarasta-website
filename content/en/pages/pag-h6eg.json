@@ -14,7 +14,6 @@
           "type": "list",
           "source": {
             "mode": "url",
-            "from": "places",
             "where": {
               "op": "and",
               "rules": [
