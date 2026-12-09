@@ -19,28 +19,28 @@ functions/api/contact.js  ← the contact form (Cloudflare Pages Function, from 
 ```
 
 ```bash
-npm install
-npm run dev            # http://localhost:5173 (hot reload); the editor: http://localhost:5173/?edit
-npm run build          # → dist/
-npm run preview        # serve dist/ on http://localhost:4173
-npm run check          # content + theme/JS lint (the pre-push hook runs it)
-npm run check:links    # after a build: every internal link in dist/ points at a file
-npm run images         # media/ → public/media (dev and build run it first)
-npm run publish-media  # media/ photos → Cloudflare R2 (.env.local)
+bun install
+bun run dev            # http://localhost:5173 (hot reload); the editor: http://localhost:5173/?edit
+bun run build          # → dist/
+bun run preview        # serve dist/ on http://localhost:4173
+bun run check          # content + theme/JS lint (the pre-push hook runs it)
+bun run check:links    # after a build: every internal link in dist/ points at a file
+bun run images         # media/ → public/media (dev and build run it first)
+bun run publish-media  # media/ photos → Cloudflare R2 (.env.local)
 ```
 
-Requires Node `^20.19.0 || >=22.12.0`.
+Requires Bun 1.4 or newer (https://bun.sh). Delete `package-lock.json` before the first `bun install`.
 
 **With ewcms checked out next to it** (the `ewcms-dev` workspace, see ewcms's README "Working on
-ewcms and a site together"): `npm install` at the workspace root links `node_modules/ewcms` to
-the local `ewcms/` folder, so engine edits show up in `npm run dev` right away, no npm link.
+ewcms and a site together"): `bun install` at the workspace root links `node_modules/ewcms` to
+the local `ewcms/` folder, so engine edits show up in `bun run dev` right away, no link step.
 
-**Upgrading ewcms:** change `#v0.1.1` in `package.json` to the new tag, `npm install`, commit
-`package.json` and `package-lock.json`.
+**Upgrading ewcms:** change `#v0.1.1` in `package.json` to the new tag, `bun install`, commit
+`package.json` and `bun.lock`.
 
 ## Deploy
 
-Cloudflare Pages: build command `npm run build`, output directory `dist`. `dist/_redirects` and
+Cloudflare Pages: build command `bun run build`, output directory `dist`. `dist/_redirects` and
 `functions/` (the contact form: `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM`, optional
-`TURNSTILE_SECRET_KEY`, see `.env.example`) work as before. `npm ci` fetches ewcms from GitHub,
+`TURNSTILE_SECRET_KEY`, see `.env.example`) work as before. `bun install --frozen-lockfile` fetches ewcms from GitHub,
 so the build needs read access to `EverythingWidget/ewcms`.

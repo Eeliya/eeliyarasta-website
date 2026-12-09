@@ -1,4 +1,4 @@
 #!/bin/sh
-# Before every push: the content and the theme checked (`ewcms check`; enabled by `npm install`).
+# Before every push: the content and the theme checked (`ewcms check`; enabled by `bun install`).
 # Git for Windows runs this with its own sh: the same in PowerShell, cmd and WSL.
-npm run check
+bun run check
