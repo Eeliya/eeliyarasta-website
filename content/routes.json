@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "routes": {
+    "/": "pag-boha",
+    "/about/": "pag-lyos",
+    "/photography/": "pag-evsk",
+    "/photography/people/": "pag-yzuw",
+    "/photography/people/:person/": { "page": "pag-gk6t", "source": "people" },
+    "/photography/places/": "pag-rugs",
+    "/photography/places/:place/": { "page": "pag-h6eg", "source": "places" },
+    "/projects/": "pag-cwyg",
+    "/404/": "pag-078h"
+  },
+  "redirects": [{ "from": "/photography/people/noor-vermeer/:slug/", "to": "/photography/people/" }]
+}
