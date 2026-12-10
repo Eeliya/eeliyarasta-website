@@ -16,7 +16,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "ewcms": "github:EverythingWidget/ewcms#3248572af8c0fc65c1c75c011ae72bccba8b551f"
+    "ewcms": "github:EverythingWidget/ewcms#237e9cc9165de88193c8dae4eb232fb9be9342dc"
   },
   "engines": {
     "bun": ">=1.4.0"

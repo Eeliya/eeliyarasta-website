@@ -5,7 +5,7 @@
     "": {
       "name": "eeliyarasta-website",
       "dependencies": {
-        "ewcms": "github:EverythingWidget/ewcms#3248572af8c0fc65c1c75c011ae72bccba8b551f",
+        "ewcms": "github:EverythingWidget/ewcms#237e9cc9165de88193c8dae4eb232fb9be9342dc",
       },
     },
   },
@@ -166,7 +166,7 @@
 
     "esrap": ["esrap@2.4.2", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.4.15" }, "peerDependencies": { "@typescript-eslint/types": "^8.2.0" }, "optionalPeers": ["@typescript-eslint/types"] }, "sha512-WpVZsWnSheHBy+fGrO/0duwnbe6ODZH1QyBbjupreSCJGojaBWRncrq+HVeIJ8eHQjEwSJg9hC4yPJyNVOrpqg=="],
 
-    "ewcms": ["ewcms@github:EverythingWidget/ewcms#3248572", { "dependencies": { "@fortawesome/fontawesome-free": "^7.3.1", "@sveltejs/vite-plugin-svelte": "^7.3.1", "aws4fetch": "^1.0.20", "gsap": "^3.15.0", "prism-code-editor": "^5.4.0", "sass": "^1.105.1", "sharp": "^0.35.5", "svelte": "^5.57.2", "vite": "^8.3.4" }, "hasInstallScript": true, "bin": { "ewcms": "bin/ewcms.mjs" } }, "EverythingWidget-ewcms-3248572", "sha512-VbbPwym6MpWIrWj/+SRE80DlKbmji+Rjr/nGQ+RpAIJ2e0L01qswxEVHDRmJTfNR1JTr1QRXNdshr3yRBIL0PQ=="],
+    "ewcms": ["ewcms@github:EverythingWidget/ewcms#237e9cc", { "dependencies": { "@fortawesome/fontawesome-free": "^7.3.1", "@sveltejs/vite-plugin-svelte": "^7.3.1", "aws4fetch": "^1.0.20", "gsap": "^3.15.0", "prism-code-editor": "^5.4.0", "sass": "^1.105.1", "sharp": "^0.35.5", "svelte": "^5.57.2", "vite": "^8.3.4" }, "hasInstallScript": true, "bin": { "ewcms": "bin/ewcms.mjs" } }, "EverythingWidget-ewcms-237e9cc", "sha512-DqqHajI59jZkiAkvjy+h4036AF4yP0AJIR+sDgcQSxD8ggdq+MgAXalm9Ax43+zSieJN4ONjqqLAL3j5sB15aw=="],
 
     "fdir": ["fdir@6.5.0", "", { "peerDependencies": { "picomatch": "^3 || ^4" }, "optionalPeers": ["picomatch"] }, "sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg=="],
 
