@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "label": "Photography topics",
+  "title": "title",
+  "properties": [
+    { "key": "title", "label": "Title", "type": "text", "required": true },
+    { "key": "image", "label": "Image", "type": "image" },
+    { "key": "count", "label": "Count", "type": "text", "width": "half" },
+    { "key": "unit", "label": "Unit (after the count)", "type": "text", "width": "half" },
+    { "key": "link", "label": "Link", "type": "link", "help": "Where the panel leads" }
+  ]
+}

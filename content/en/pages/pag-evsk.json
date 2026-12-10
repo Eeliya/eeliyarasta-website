@@ -38,27 +38,8 @@
         {
           "id": "wdg-2wrz",
           "type": "list",
-          "config": {
-            "custom": true,
-            "template": "preset:panel",
-            "arrangement": "grid",
-            "columns": "2",
-            "gap": 2,
-            "items": [
-              {
-                "title": "People",
-                "image": "people/noor-vermeer/01.jpg",
-                "source": "people",
-                "unit": "models"
-              },
-              {
-                "title": "Places",
-                "image": "places/kasteel-de-haar/02.jpg",
-                "source": "places",
-                "unit": "places"
-              }
-            ]
-          },
+          "source": { "mode": "all", "from": "topics" },
+          "config": { "template": "preset:panel", "arrangement": "grid", "columns": "2", "gap": 2 },
           "motion": { "animation": "grid-reveal", "trigger": "load", "delay": 0.3 }
         }
       ]

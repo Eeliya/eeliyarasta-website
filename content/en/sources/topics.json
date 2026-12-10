@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "people",
+      "title": "People",
+      "image": "people/noor-vermeer/01.jpg",
+      "count": "04",
+      "unit": "models",
+      "link": { "page": "pag-yzuw" }
+    },
+    {
+      "id": "places",
+      "title": "Places",
+      "image": "places/kasteel-de-haar/02.jpg",
+      "count": "02",
+      "unit": "places",
+      "link": { "page": "pag-rugs" }
+    }
+  ]
+}
