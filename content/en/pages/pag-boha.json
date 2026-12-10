@@ -19,7 +19,7 @@
             {
               "src": "people/noor-vermeer/02.jpg",
               "link": {
-                "item": { "source": "people", "id": "itm-qw7b" }
+                "item": { "source": "people", "id": "noor-vermeer" }
               },
               "label": "Noor Vermeer",
               "x": 7,
@@ -31,7 +31,7 @@
             {
               "src": "people/daan-okafor/02.jpg",
               "link": {
-                "item": { "source": "people", "id": "itm-3pdk" }
+                "item": { "source": "people", "id": "daan-okafor" }
               },
               "label": "Daan Okafor",
               "x": 31,
@@ -43,7 +43,7 @@
             {
               "src": "places/kasteel-de-haar/02.jpg",
               "link": {
-                "item": { "source": "places", "id": "itm-an0r" }
+                "item": { "source": "places", "id": "kasteel-de-haar" }
               },
               "label": "Kasteel de Haar",
               "x": 63,
@@ -55,7 +55,7 @@
             {
               "src": "people/noor-vermeer/06.jpg",
               "link": {
-                "item": { "source": "people", "id": "itm-qw7b" }
+                "item": { "source": "people", "id": "noor-vermeer" }
               },
               "label": "Noor Vermeer",
               "x": 85,
@@ -67,7 +67,7 @@
             {
               "src": "people/daan-okafor/05.jpg",
               "link": {
-                "item": { "source": "people", "id": "itm-3pdk" }
+                "item": { "source": "people", "id": "daan-okafor" }
               },
               "label": "Daan Okafor",
               "x": 2,
@@ -79,7 +79,7 @@
             {
               "src": "people/noor-vermeer/04.jpg",
               "link": {
-                "item": { "source": "people", "id": "itm-qw7b" }
+                "item": { "source": "people", "id": "noor-vermeer" }
               },
               "label": "Noor Vermeer",
               "x": 22,
@@ -92,7 +92,7 @@
             {
               "src": "places/concrete-studies/05.jpg",
               "link": {
-                "item": { "source": "places", "id": "itm-lyke" }
+                "item": { "source": "places", "id": "concrete-studies" }
               },
               "label": "Concrete Studies",
               "x": 47,
@@ -104,7 +104,7 @@
             {
               "src": "people/daan-okafor/01.jpg",
               "link": {
-                "item": { "source": "people", "id": "itm-3pdk" }
+                "item": { "source": "people", "id": "daan-okafor" }
               },
               "label": "Daan Okafor",
               "x": 66,
@@ -117,7 +117,7 @@
             {
               "src": "people/noor-vermeer/01.jpg",
               "link": {
-                "item": { "source": "people", "id": "itm-qw7b" }
+                "item": { "source": "people", "id": "noor-vermeer" }
               },
               "label": "Noor Vermeer",
               "x": 86,

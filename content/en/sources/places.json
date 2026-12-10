@@ -2,8 +2,7 @@
   "version": 1,
   "items": [
     {
-      "id": "itm-an0r",
-      "slug": "kasteel-de-haar",
+      "id": "kasteel-de-haar",
       "title": "Kasteel de Haar",
       "placeholder": true,
       "note": "PLACEHOLDER album: stock photos from Unsplash (Pourya Gohari). Replace with own photos.",
@@ -25,8 +24,7 @@
       "curtainText": "Kasteel de Haar"
     },
     {
-      "id": "itm-lyke",
-      "slug": "concrete-studies",
+      "id": "concrete-studies",
       "title": "Concrete Studies",
       "placeholder": true,
       "note": "PLACEHOLDER album: stock photos from Unsplash (various photographers). Replace with own photos.",

@@ -2,15 +2,7 @@
   "version": 1,
   "label": "People",
   "title": "title",
-  "slug": "slug",
   "properties": [
-    {
-      "key": "slug",
-      "label": "Slug",
-      "type": "text",
-      "required": true,
-      "help": "The page URL, /photography/people/<slug>/. When it changes, Save redirects the old one."
-    },
     { "key": "title", "label": "Name", "type": "text", "required": true },
     { "key": "role", "label": "Role", "type": "text", "width": "half", "list": true },
     { "key": "agency", "label": "Agency", "type": "text", "width": "half" },

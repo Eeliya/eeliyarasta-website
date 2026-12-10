@@ -16,18 +16,10 @@
             "mode": "url",
             "where": {
               "op": "and",
-              "rules": [
-                {
-                  "param": "place",
-                  "property": "slug"
-                }
-              ]
+              "rules": [{ "param": "place", "property": "id" }]
             }
           },
-          "config": {
-            "template": "tpl-albl",
-            "columns": "1"
-          }
+          "config": { "template": "tpl-albl", "columns": "1" }
         }
       ]
     }

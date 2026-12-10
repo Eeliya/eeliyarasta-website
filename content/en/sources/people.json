@@ -2,8 +2,7 @@
   "version": 1,
   "items": [
     {
-      "id": "itm-qw7b",
-      "slug": "noor-vermeer",
+      "id": "noor-vermeer",
       "title": "Noor Vermeer",
       "placeholder": true,
       "note": "PLACEHOLDER model: invented name, stock photos from Unsplash. Replace with a real shoot.",
@@ -27,8 +26,7 @@
       "curtainText": "Noor Vermeer"
     },
     {
-      "id": "itm-3pdk",
-      "slug": "daan-okafor",
+      "id": "daan-okafor",
       "title": "Daan Okafor",
       "placeholder": true,
       "note": "PLACEHOLDER model: invented name, stock photos from Unsplash. Replace with a real shoot.",
@@ -51,8 +49,7 @@
       "curtainText": "Daan Okafor"
     },
     {
-      "id": "itm-hx4p",
-      "slug": "mila-example",
+      "id": "mila-example",
       "title": "Mila Example",
       "placeholder": true,
       "note": "PLACEHOLDER model: invented name, reuses existing placeholder photos from the repo (Unsplash). Replace with a real shoot.",
@@ -72,8 +69,7 @@
       "curtainText": "Mila Example"
     },
     {
-      "id": "itm-y8gp",
-      "slug": "joris-placeholder",
+      "id": "joris-placeholder",
       "title": "Joris Placeholder",
       "placeholder": true,
       "note": "PLACEHOLDER model: invented name, reuses existing placeholder photos from the repo (Unsplash). Replace with a real shoot.",
