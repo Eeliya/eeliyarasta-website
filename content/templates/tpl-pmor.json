@@ -59,7 +59,6 @@
             "phone": {
               "col": 1,
               "span": 60,
-              "row": 1,
               "link": {
                 "to": "wdg-mpho",
                 "gap": 4
@@ -88,7 +87,6 @@
             "base": {
               "col": 56,
               "span": 30,
-              "row": 1,
               "link": {
                 "to": "wdg-mbod",
                 "gap": 4
@@ -97,7 +95,6 @@
             "phone": {
               "col": 1,
               "span": 40,
-              "row": 1,
               "link": {
                 "to": "wdg-mbod",
                 "gap": 4

@@ -53,7 +53,6 @@
             "base": {
               "col": 1,
               "span": 30,
-              "row": 1,
               "link": {
                 "to": "wdg-aback",
                 "gap": 6
@@ -62,7 +61,6 @@
             "phone": {
               "col": 1,
               "span": 60,
-              "row": 1,
               "link": {
                 "to": "wdg-aback",
                 "gap": 4
@@ -94,7 +92,6 @@
             "base": {
               "col": 1,
               "span": 14,
-              "row": 1,
               "link": {
                 "to": "wdg-atit",
                 "gap": 6
@@ -103,7 +100,6 @@
             "phone": {
               "col": 1,
               "span": 29,
-              "row": 1,
               "link": {
                 "to": "wdg-atit",
                 "gap": 6
@@ -135,7 +131,6 @@
             "base": {
               "col": 1,
               "span": 14,
-              "row": 1,
               "link": {
                 "to": "wdg-af00",
                 "gap": 1
@@ -144,7 +139,6 @@
             "phone": {
               "col": 1,
               "span": 29,
-              "row": 1,
               "link": {
                 "to": "wdg-af00",
                 "gap": 2
@@ -176,7 +170,6 @@
             "base": {
               "col": 16,
               "span": 14,
-              "row": 1,
               "link": {
                 "to": "wdg-atit",
                 "gap": 6
@@ -185,7 +178,6 @@
             "phone": {
               "col": 31,
               "span": 29,
-              "row": 1,
               "link": {
                 "to": "wdg-atit",
                 "gap": 6
@@ -217,7 +209,6 @@
             "base": {
               "col": 16,
               "span": 14,
-              "row": 1,
               "link": {
                 "to": "wdg-af01",
                 "gap": 1
@@ -226,7 +217,6 @@
             "phone": {
               "col": 31,
               "span": 29,
-              "row": 1,
               "link": {
                 "to": "wdg-af01",
                 "gap": 2
@@ -258,7 +248,6 @@
             "base": {
               "col": 1,
               "span": 14,
-              "row": 1,
               "link": {
                 "to": "wdg-af00v",
                 "gap": 4
@@ -267,7 +256,6 @@
             "phone": {
               "col": 1,
               "span": 29,
-              "row": 1,
               "link": {
                 "to": "wdg-af00v",
                 "gap": 4
@@ -299,7 +287,6 @@
             "base": {
               "col": 1,
               "span": 14,
-              "row": 1,
               "link": {
                 "to": "wdg-af02",
                 "gap": 1
@@ -308,7 +295,6 @@
             "phone": {
               "col": 1,
               "span": 29,
-              "row": 1,
               "link": {
                 "to": "wdg-af02",
                 "gap": 2
@@ -340,7 +326,6 @@
             "base": {
               "col": 16,
               "span": 14,
-              "row": 1,
               "link": {
                 "to": "wdg-af00v",
                 "gap": 4
@@ -349,7 +334,6 @@
             "phone": {
               "col": 31,
               "span": 29,
-              "row": 1,
               "link": {
                 "to": "wdg-af00v",
                 "gap": 4
@@ -381,7 +365,6 @@
             "base": {
               "col": 16,
               "span": 14,
-              "row": 1,
               "link": {
                 "to": "wdg-af03",
                 "gap": 1
@@ -390,7 +373,6 @@
             "phone": {
               "col": 31,
               "span": 29,
-              "row": 1,
               "link": {
                 "to": "wdg-af03",
                 "gap": 2
@@ -416,7 +398,6 @@
             "base": {
               "col": 1,
               "span": 30,
-              "row": 1,
               "link": {
                 "to": "wdg-af02v",
                 "gap": 5
@@ -425,7 +406,6 @@
             "phone": {
               "col": 1,
               "span": 60,
-              "row": 1,
               "link": {
                 "to": "wdg-af02v",
                 "gap": 5
@@ -460,7 +440,6 @@
             "phone": {
               "col": 1,
               "span": 60,
-              "row": 1,
               "link": {
                 "to": "wdg-abod",
                 "gap": 6

@@ -32,7 +32,6 @@
             "phone": {
               "col": 1,
               "span": 60,
-              "row": 80,
               "link": { "to": "wdg-wrvr", "gap": 4 }
             }
           }
@@ -52,13 +51,11 @@
             "base": {
               "col": 60,
               "span": 50,
-              "link": { "to": "wdg-ab7l", "gap": 7 },
-              "row": 9
+              "link": { "to": "wdg-ab7l", "gap": 7 }
             },
             "phone": {
               "col": 1,
               "span": 60,
-              "row": 83,
               "link": { "to": "wdg-ab7l", "gap": 2 }
             }
           }
@@ -94,13 +91,11 @@
             "base": {
               "col": 60,
               "span": 46,
-              "link": { "to": "wdg-ab0h", "gap": 3 },
-              "row": 13
+              "link": { "to": "wdg-ab0h", "gap": 3 }
             },
             "phone": {
               "col": 1,
               "span": 60,
-              "row": 86,
               "link": { "to": "wdg-ab0h", "gap": 2 }
             }
           }
@@ -130,14 +125,12 @@
             "base": {
               "col": 60,
               "span": 29,
-              "link": { "to": "wdg-ab1t", "gap": 3 },
-              "row": 17
+              "link": { "to": "wdg-ab1t", "gap": 3 }
             },
             "phone": {
               "col": 1,
               "span": 29,
-              "link": { "to": "wdg-ab1t", "gap": 2 },
-              "row": 89
+              "link": { "to": "wdg-ab1t", "gap": 2 }
             }
           }
         },
@@ -165,14 +158,12 @@
           "layout": {
             "base": {
               "col": 92,
-              "link": { "to": "wdg-ab1t", "gap": 3 },
-              "row": 17
+              "link": { "to": "wdg-ab1t", "gap": 3 }
             },
             "phone": {
               "col": 31,
               "span": 30,
-              "link": { "to": "wdg-ab1t", "gap": 2 },
-              "row": 89
+              "link": { "to": "wdg-ab1t", "gap": 2 }
             }
           }
         },
@@ -187,14 +178,12 @@
             "base": {
               "col": 60,
               "span": 12,
-              "link": { "to": "wdg-ab2f", "gap": 3 },
-              "row": 21
+              "link": { "to": "wdg-ab2f", "gap": 3 }
             },
             "phone": {
               "col": 1,
               "span": 20,
-              "link": { "to": "wdg-ab2f", "gap": 2 },
-              "row": 92
+              "link": { "to": "wdg-ab2f", "gap": 2 }
             }
           }
         },
@@ -209,14 +198,12 @@
             "base": {
               "col": 73,
               "span": 14,
-              "link": { "to": "wdg-ab2f", "gap": 3 },
-              "row": 21
+              "link": { "to": "wdg-ab2f", "gap": 3 }
             },
             "phone": {
               "col": 22,
               "span": 24,
-              "link": { "to": "wdg-ab2f", "gap": 2 },
-              "row": 92
+              "link": { "to": "wdg-ab2f", "gap": 2 }
             }
           }
         },
@@ -231,14 +218,12 @@
             "base": {
               "col": 88,
               "span": 13,
-              "link": { "to": "wdg-ab2f", "gap": 3 },
-              "row": 21
+              "link": { "to": "wdg-ab2f", "gap": 3 }
             },
             "phone": {
               "col": 1,
               "span": 22,
-              "link": { "to": "wdg-ab4e", "gap": 2 },
-              "row": 95
+              "link": { "to": "wdg-ab4e", "gap": 2 }
             }
           }
         }

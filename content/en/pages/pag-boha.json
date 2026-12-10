@@ -191,8 +191,7 @@
             "phone": {
               "col": 1,
               "span": 20,
-              "link": { "to": "wdg-k7hd", "gap": 2 },
-              "row": 1
+              "link": { "to": "wdg-k7hd", "gap": 2 }
             }
           }
         },
@@ -214,8 +213,7 @@
             "phone": {
               "col": 1,
               "span": 60,
-              "link": { "to": "wdg-k7sa", "gap": 12 },
-              "row": 1
+              "link": { "to": "wdg-k7sa", "gap": 12 }
             }
           },
           "motion": { "animation": "grid-reveal" }
@@ -257,8 +255,7 @@
             "phone": {
               "col": 1,
               "span": 20,
-              "link": { "to": "wdg-p3hd", "gap": 2 },
-              "row": 1
+              "link": { "to": "wdg-p3hd", "gap": 2 }
             }
           }
         },
@@ -274,8 +271,7 @@
             "phone": {
               "col": 1,
               "span": 60,
-              "link": { "to": "wdg-p3sa", "gap": 12 },
-              "row": 1
+              "link": { "to": "wdg-p3sa", "gap": 12 }
             }
           },
           "motion": { "animation": "grid-reveal", "stagger": 0.15 }
@@ -317,8 +313,7 @@
             "phone": {
               "col": 1,
               "span": 20,
-              "link": { "to": "wdg-r9hd", "gap": 2 },
-              "row": 1
+              "link": { "to": "wdg-r9hd", "gap": 2 }
             }
           }
         },
@@ -334,8 +329,7 @@
             "phone": {
               "col": 1,
               "span": 60,
-              "link": { "to": "wdg-r9sa", "gap": 12 },
-              "row": 1
+              "link": { "to": "wdg-r9sa", "gap": 12 }
             }
           },
           "motion": { "animation": "list-up", "trigger": "load" }
