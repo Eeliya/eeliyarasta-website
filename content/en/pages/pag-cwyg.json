@@ -29,7 +29,7 @@
                   "t": "Projects "
                 },
                 {
-                  "property": "projects"
+                  "property": "projects.@count"
                 }
               ]
             },

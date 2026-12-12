@@ -29,7 +29,7 @@
                   "t": "Places "
                 },
                 {
-                  "property": "places"
+                  "property": "places.@count"
                 }
               ]
             },
