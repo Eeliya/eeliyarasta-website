@@ -19,10 +19,9 @@
   "social": [
     {
       "label": "Instagram",
-      "handle": "@eeliya.rasta",
       "url": "https://www.instagram.com/eeliya.rasta/"
     },
-    { "label": "YouTube", "handle": "@eeliyarasta", "url": "https://www.youtube.com/@eeliyarasta" },
-    { "label": "GitHub", "handle": "Eeliya", "url": "https://github.com/Eeliya" }
+    { "label": "YouTube", "url": "https://www.youtube.com/@eeliyarasta" },
+    { "label": "GitHub", "url": "https://github.com/Eeliya" }
   ]
 }
