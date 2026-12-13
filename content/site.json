@@ -9,13 +9,10 @@
   "description": "Eeliya Rasta is a portrait and editorial photographer in the Netherlands, shooting on a Fujifilm X100V, who also builds websites and DIY things.",
   "robots": "index",
   "entityType": "Person",
-  "tagline": "Portrait & editorial photography",
-  "location": "Netherlands",
   "jobTitle": "Photographer",
   "country": "NL",
   "socialImage": "people/noor-vermeer/02.jpg",
   "email": "hello@eeliyarasta.com",
-  "emailIsPlaceholder": true,
   "social": [
     {
       "label": "Instagram",
