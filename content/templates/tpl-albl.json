@@ -11,7 +11,7 @@
       "id": "sec-albl",
       "widgets": [
         {
-          "id": "wdg-aback",
+          "id": "wdg-lbck",
           "type": "button",
           "role": "back",
           "label": "← Places",
@@ -36,7 +36,7 @@
           }
         },
         {
-          "id": "wdg-atit",
+          "id": "wdg-ltit",
           "type": "text",
           "role": "title",
           "body": [
@@ -54,7 +54,7 @@
               "col": 1,
               "span": 30,
               "link": {
-                "to": "wdg-aback",
+                "to": "wdg-lbck",
                 "gap": 6
               }
             },
@@ -62,14 +62,14 @@
               "col": 1,
               "span": 60,
               "link": {
-                "to": "wdg-aback",
+                "to": "wdg-lbck",
                 "gap": 4
               }
             }
           }
         },
         {
-          "id": "wdg-af00",
+          "id": "wdg-lf00",
           "type": "text",
           "role": "fact",
           "body": [
@@ -93,7 +93,7 @@
               "col": 1,
               "span": 14,
               "link": {
-                "to": "wdg-atit",
+                "to": "wdg-ltit",
                 "gap": 6
               }
             },
@@ -101,14 +101,14 @@
               "col": 1,
               "span": 29,
               "link": {
-                "to": "wdg-atit",
+                "to": "wdg-ltit",
                 "gap": 6
               }
             }
           }
         },
         {
-          "id": "wdg-af00v",
+          "id": "wdg-lf00v",
           "type": "text",
           "role": "fact",
           "body": [
@@ -132,7 +132,7 @@
               "col": 1,
               "span": 14,
               "link": {
-                "to": "wdg-af00",
+                "to": "wdg-lf00",
                 "gap": 1
               }
             },
@@ -140,14 +140,14 @@
               "col": 1,
               "span": 29,
               "link": {
-                "to": "wdg-af00",
+                "to": "wdg-lf00",
                 "gap": 2
               }
             }
           }
         },
         {
-          "id": "wdg-af01",
+          "id": "wdg-lf01",
           "type": "text",
           "role": "fact",
           "body": [
@@ -171,7 +171,7 @@
               "col": 16,
               "span": 14,
               "link": {
-                "to": "wdg-atit",
+                "to": "wdg-ltit",
                 "gap": 6
               }
             },
@@ -179,14 +179,14 @@
               "col": 31,
               "span": 29,
               "link": {
-                "to": "wdg-atit",
+                "to": "wdg-ltit",
                 "gap": 6
               }
             }
           }
         },
         {
-          "id": "wdg-af01v",
+          "id": "wdg-lf01v",
           "type": "text",
           "role": "fact",
           "body": [
@@ -210,7 +210,7 @@
               "col": 16,
               "span": 14,
               "link": {
-                "to": "wdg-af01",
+                "to": "wdg-lf01",
                 "gap": 1
               }
             },
@@ -218,14 +218,14 @@
               "col": 31,
               "span": 29,
               "link": {
-                "to": "wdg-af01",
+                "to": "wdg-lf01",
                 "gap": 2
               }
             }
           }
         },
         {
-          "id": "wdg-abod",
+          "id": "wdg-lbod",
           "type": "text",
           "role": "summary",
           "body": [
@@ -243,7 +243,7 @@
               "col": 1,
               "span": 30,
               "link": {
-                "to": "wdg-af00v",
+                "to": "wdg-lf00v",
                 "gap": 5
               }
             },
@@ -251,14 +251,14 @@
               "col": 1,
               "span": 60,
               "link": {
-                "to": "wdg-af00v",
+                "to": "wdg-lf00v",
                 "gap": 5
               }
             }
           }
         },
         {
-          "id": "wdg-apho",
+          "id": "wdg-lpho",
           "type": "list",
           "role": "images",
           "source": {
@@ -285,7 +285,7 @@
               "col": 1,
               "span": 60,
               "link": {
-                "to": "wdg-abod",
+                "to": "wdg-lbod",
                 "gap": 6
               }
             }

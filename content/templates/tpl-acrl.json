@@ -12,7 +12,7 @@
       "id": "sec-acrl",
       "widgets": [
         {
-          "id": "wdg-cpho",
+          "id": "wdg-lcph",
           "type": "image",
           "role": "image",
           "src": [
@@ -32,7 +32,7 @@
           }
         },
         {
-          "id": "wdg-cnam",
+          "id": "wdg-lcnm",
           "type": "text",
           "role": "name",
           "body": [
@@ -50,14 +50,14 @@
               "col": 1,
               "span": 120,
               "link": {
-                "to": "wdg-cpho",
+                "to": "wdg-lcph",
                 "gap": 3
               }
             }
           }
         },
         {
-          "id": "wdg-cmet",
+          "id": "wdg-lcm1",
           "type": "text",
           "role": "meta",
           "body": [
@@ -81,7 +81,7 @@
               "col": 1,
               "span": 120,
               "link": {
-                "to": "wdg-cnam",
+                "to": "wdg-lcnm",
                 "gap": 1
               }
             }

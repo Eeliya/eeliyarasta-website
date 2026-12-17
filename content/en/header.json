@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "labels": {
+    "mn-home": "Home",
+    "mn-phot": "Photography",
+    "mn-phot.all": "All photography",
+    "mn-peop": "People",
+    "mn-plac": "Places",
+    "mn-proj": "Projects",
+    "mn-proj.all": "All projects",
+    "mn-abou": "About"
+  }
+}
