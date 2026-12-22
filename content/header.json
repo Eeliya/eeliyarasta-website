@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "header": [
+  "menu": [
     {
       "id": "mn-home",
       "page": "pag-boha"
@@ -31,5 +31,13 @@
       "page": "pag-lyos"
     }
   ],
-  "rows": 6
+  "rows": 6,
+  "cta": {
+    "show": true
+  },
+  "menuArea": {
+    "col": 21,
+    "span": 86
+  },
+  "logo": "about/x100v.jpg"
 }
